@@ -10,11 +10,13 @@
 
 ### Highlights
 
-- **67 pull requests merged into 44 open-source repositories totalling 708,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
+- **68 pull requests merged into 45 open-source repositories totalling 750,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
+- **4 paid website clients, 2 live so far:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
 - **15,200+ sales and 344k Robux (~$1.3k at the DevEx rate) in the past year** from 3D accessories made on my own local-GPU generation pipeline.
 - **1.57x faster LLM decoding at 16k context** on an RTX 4090, found with a roofline built from measured hardware ceilings.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
 - **A Redis-compatible database engine from scratch** in Java 21: ~100K writes/s and ~130K reads/s single-threaded.
+- **Built the [Curb Cut Project](https://curbcutproject.org)**, a WCAG 2.2 scanner on Cloudflare, and published a study of 70 nonprofit homepages: 94.2% had a detectable failure ([open data](https://github.com/ethanstoner/curbcut-research)).
 
 ### Tech Stack
 
@@ -127,22 +129,22 @@ Deployed AWS's [multi-provider GenAI gateway reference design](https://github.co
 
 ## Open Source
 
-**67 pull requests merged into 44 repositories totalling 708,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
+**68 pull requests merged into 45 repositories totalling 750,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
 
 | Repo | ★ | Merged | What it fixed |
 |---|---|---|---|
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 66.2k | 3 | Kept `node:fs` out of the browser build, fixed 25 tests that failed on every Windows clone, and bounded CCTV media downloads with an idle deadline. |
-| [withastro/astro](https://github.com/withastro/astro/pull/17861) | 64.1k | 1 | Fallback route generation swapped the locale as a substring, corrupting any path segment that merely started with the locale code. |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.6k | 1 | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 67.5k | 3 | Kept `node:fs` out of the browser build, fixed 25 tests that failed on every Windows clone, and bounded CCTV media downloads with an idle deadline. |
+| [withastro/astro](https://github.com/withastro/astro/pull/17861) | 64.3k | 1 | Fallback route generation swapped the locale as a substring, corrupting any path segment that merely started with the locale code. |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.7k | 1 | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
 | [psf/black](https://github.com/psf/black/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 42.2k | 2 | Formatting from a notebook crashed because it assumed every stdout has a `.buffer`, and `--unstable` wrapped an unmergeable implicit string concatenation into code it couldn't parse. |
-| [trpc/trpc](https://github.com/trpc/trpc/pull/7555) | 40.8k | 1 | A malformed escape in the request path surfaced as a 500 and a fake internal error, so any crawler hitting `/trpc/%` set off `onError`. It now returns 400. |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 38.7k | 3 | Reference links that resolve on GitHub and for the agent, and "newest first" history that really is, fixing three tests already failing on `main`. |
-| [glanceapp/glance](https://github.com/glanceapp/glance/pull/1080) | 38.3k | 1 | The Docker widget's category filter ran before child containers were grouped, so children without their own label silently disappeared. |
+| [trpc/trpc](https://github.com/trpc/trpc/pull/7555) | 40.9k | 1 | A malformed escape in the request path surfaced as a 500 and a fake internal error, so any crawler hitting `/trpc/%` set off `onError`. It now returns 400. |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 39.3k | 3 | Reference links that resolve on GitHub and for the agent, and "newest first" history that really is, fixing three tests already failing on `main`. |
+| [glanceapp/glance](https://github.com/glanceapp/glance/pull/1080) | 38.4k | 1 | The Docker widget's category filter ran before child containers were grouped, so children without their own label silently disappeared. |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2/pull/30) | 36.3k | 1 | The installer looked for `CLAUDE_HOME`, which Claude Code doesn't have, so anyone who moved their config got the skill installed where it is never read. |
 | [raysan5/raylib](https://github.com/raysan5/raylib/pull/6187) | 35.8k | 1 | `MatrixCompose()` read back vector components it had just overwritten, so most rotations produced a wrong matrix. |
-| [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 35.4k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
-| [fmtlib/fmt](https://github.com/fmtlib/fmt/pull/4919) | 26.0k | 1 | A test target built from `format.cc` never inherited the library's `/utf-8`, so the pedantic build did not compile under MSVC. |
+| [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 35.6k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
 
-Plus 52 more merges across Prefect, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 24 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
+Plus 53 more merges across Prefect, fmt, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 24 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
 
 Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/322), where the reporter wrote "I cannot explain the root cause" and I narrowed it down by elimination, and [trueforge #464](https://github.com/truefoundry/trueforge/pull/464), where a reviewer asked whether an abort was needed and I measured it instead of arguing: `Promise.race` frees the caller but leaves the socket open.
 
@@ -184,4 +186,3 @@ Deployed a multi-provider GenAI gateway on AWS end to end, provisioning ~120 res
 - **Great Oak High School**, Temecula, CA, Diploma · June 2026
 - **Anthropic (Claude Academy, 24 badges):** Claude API, Amazon Bedrock, Google Cloud, Model Context Protocol (Advanced), Agent Skills, Claude Code ([all, each with a verify link](https://ethanstoner.dev/certifications))
 - **OpenAI Academy:** Agents & Workflows, AI Foundations, Applied AI Foundations
-- **AWS Certified Cloud Practitioner (CLF-C02):** exam in progress
