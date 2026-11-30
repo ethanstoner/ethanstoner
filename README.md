@@ -99,17 +99,18 @@ Traces the Kaggle Heart Failure Prediction CSV back to its four UCI hospital sou
 `Python` · `pandas` · `scikit-learn` · `pytest`
 <br clear="right">
 
-<img align="right" width="300" src="https://ethanstoner.dev/media/landed-768.webp?v=1" alt="">
+<img align="right" width="300" src="https://ethanstoner.dev/media/websites/spinbanner-home-768.webp" alt="">
 
-### [Landed](https://landedcards.com): pricing for card shops
+### [SpinBanner](https://spinbanner.com): logos in, looping 3D videos out
 
-Paste a TCGplayer link and get a whole-dollar sticker price for every condition, matched to what a buyer would pay online including shipping. I'm the sole engineer.
+An automated pipeline that renders 3D logo videos in Blender, schedules them on TikTok and sells custom ones. I'm the sole engineer; the source is private.
 
-- Full stack on Cloudflare Workers, D1 and KV, with an hourly cron keeping prices current.
-- Pricing engine written **twice on purpose**: a Python reference and the production TypeScript port, with golden tests asserting they match byte for byte.
-- **371 automated tests.** Deployed but not yet in service: Clerk auth and Stripe billing are wired in test mode.
+- **396 automated posts reached 30.8M TikTok views** in 22 days; 6 passed 1M views.
+- The shop took **26 paid orders from 26 different buyers in its first 9 days**, with no ad spend.
+- Every video is 1920x1080 at 60 fps, rendered in **40 to 52 s on one GPU**, and passes an automatic frame check before it goes out.
+- Storefront on Cloudflare Workers, R2 and Stripe Checkout, with a review queue, signed download links and email through Amazon SES.
 
-`TypeScript` · `Cloudflare Workers` · `D1` · `Stripe` · `Python`
+`Python` · `Blender` · `FFmpeg` · `Cloudflare Workers` · `Stripe`
 <br clear="right">
 
 <img align="right" width="300" src="https://ethanstoner.dev/media/genai-gateway-696.webp?v=1" alt="">
@@ -152,8 +153,11 @@ Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/
 
 ## Experience
 
-**Landed**, Founder & Solo Engineer · 2026 – Present<br>
-Built and deployed a card-pricing tool as sole engineer across product, infrastructure and testing. 371 automated tests; billing wired in test mode, not yet in service.
+**SpinBanner**, Founder & Solo Engineer · 2026 – Present<br>
+Built an automated pipeline that renders 3D logo videos on the GPU and schedules them on TikTok: **396 posts, 30.8M views in 22 days**. Launched spinbanner.com on Cloudflare Workers and Stripe: 26 paid orders in its first 9 days.
+
+**Freelance Web Developer**, 4 paid clients (2 live, 2 in progress) · 2026<br>
+Moved a caramel shop off Squarespace to a custom Square store ([cherylscaramels.com](https://cherylscaramels.com), 189 subscribers migrated) and replaced a band's paid Wix plans ([rivermistband.com](https://rivermistband.com)). Moved five live sites' email to Amazon SES (DKIM, DMARC) after a shared sending cap blocked client mail.
 
 **Roblox UGC**, Independent Creator · 2025 – Present<br>
 Design and sell avatar items across my Roblox groups: **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year**, 12,000+ of them 3D items and emotes from my own AI pipelines. The 3D generation runs on a local GPU.
