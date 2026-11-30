@@ -12,7 +12,7 @@
 
 - **68 pull requests merged into 45 open-source repositories totalling 750,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
 - **4 paid website clients, 2 live so far:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
-- **9,700+ sales and 300k+ Robux (~$1.1k at the DevEx rate) in the past year** from 3D accessories made on my own local-GPU generation pipeline.
+- **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year** across my Roblox groups, 9,700+ of them 3D items made on my own local-GPU generation pipeline.
 - **1.57x faster LLM decoding at 16k context** on an RTX 4090, found with a roofline built from measured hardware ceilings.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
 - **A Redis-compatible database engine from scratch** in Java 21: ~100K writes/s and ~130K reads/s single-threaded.
@@ -156,7 +156,7 @@ Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/
 Built and deployed a card-pricing tool as sole engineer across product, infrastructure and testing. 371 automated tests; billing wired in test mode, not yet in service.
 
 **Roblox UGC**, Independent Creator · 2025 – Present<br>
-Design and sell 3D avatar accessories made with a local-GPU generation pipeline: **9,700+ sales and 300k+ Robux (~$1.1k at the DevEx rate) in the past year.**
+Design and sell avatar items across my Roblox groups: **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year**, 9,700+ of them 3D items made with a local-GPU generation pipeline.
 
 **Riffyx Labs**, Engineering Mentee · 2025 – 2026<br>
 Deployed a multi-provider GenAI gateway on AWS end to end, provisioning ~120 resources with Terraform across ECS Fargate, RDS, ALB, WAF and Bedrock, with Guardrails and PII masking.
