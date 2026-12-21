@@ -10,7 +10,7 @@
 
 ### Highlights
 
-- **68 pull requests merged into 45 open-source repositories totalling 750,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
+- **65 pull requests merged into 48 open-source repositories totalling 750,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
 - **4 paid website clients, 2 live so far:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
 - **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year** across my Roblox groups, 12,000+ of them 3D items and emotes from my own AI pipelines (3D generation runs on a local GPU).
 - **1.57x faster LLM decoding at 16k context** on an RTX 4090, found with a roofline built from measured hardware ceilings.
@@ -130,7 +130,7 @@ Deployed AWS's [multi-provider GenAI gateway reference design](https://github.co
 
 ## Open Source
 
-**68 pull requests merged into 45 repositories totalling 750,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
+**65 pull requests merged into 48 repositories totalling 750,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
 
 | Repo | ★ | Merged | What it fixed |
 |---|---|---|---|
@@ -145,7 +145,7 @@ Deployed AWS's [multi-provider GenAI gateway reference design](https://github.co
 | [raysan5/raylib](https://github.com/raysan5/raylib/pull/6187) | 35.8k | 1 | `MatrixCompose()` read back vector components it had just overwritten, so most rotations produced a wrong matrix. |
 | [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 35.6k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
 
-Plus 53 more merges across Prefect, fmt, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 24 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
+Plus 50 more merges across Prefect, fmt, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 27 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
 
 Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/322), where the reporter wrote "I cannot explain the root cause" and I narrowed it down by elimination, and [trueforge #464](https://github.com/truefoundry/trueforge/pull/464), where a reviewer asked whether an abort was needed and I measured it instead of arguing: `Promise.race` frees the caller but leaves the socket open.
 
