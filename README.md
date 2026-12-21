@@ -10,8 +10,8 @@
 
 ### Highlights
 
-- **65 pull requests merged into 48 open-source repositories totalling 750,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
-- **4 paid website clients, 2 live so far:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
+- **65 pull requests merged into 48 open-source repositories totalling 780,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
+- **4 paid website clients, all live:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
 - **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year** across my Roblox groups, 12,000+ of them 3D items and emotes from my own AI pipelines (3D generation runs on a local GPU).
 - **1.57x faster LLM decoding at 16k context** on an RTX 4090, found with a roofline built from measured hardware ceilings.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
@@ -65,7 +65,7 @@ A chess engine written from scratch in C++20, with an NNUE evaluation trained in
 
 - Rated **2976 (95% CI 2933-3019)** from 300 games against Stockfish 19 capped at 2800-3190, on Stockfish's own scale at 10s + 0.1s. The first version rated 2688.
 - The network trained on **120M self-play positions** beat the hand-written evaluation by **+175 ± 32 Elo**, and every retrain after it had to pass an SPRT match to ship.
-- Lazy SMP search gains **+269 Elo** at 8 threads. Move generation matches all 32 published perft counts (610M nodes, ~113M nodes/s).
+- Lazy SMP search gains **+269 Elo** at 8 threads. Move generation matches all 32 published perft counts (610M nodes, ~144M nodes/s).
 - Plays rated blitz on Lichess as a BOT account, currently around 2600.
 
 `C++20` · `PyTorch` · `NNUE` · `CMake`
@@ -105,8 +105,8 @@ Traces the Kaggle Heart Failure Prediction CSV back to its four UCI hospital sou
 
 An automated pipeline that renders 3D logo videos in Blender, schedules them on TikTok and sells custom ones. I'm the sole engineer; the source is private.
 
-- **540+ automated posts reached 65M TikTok views** in six weeks; 15 passed 1M views.
-- The shop took **109 paid orders from 106 different buyers in its first four weeks**.
+- **770+ automated posts reached 89M+ TikTok views** in nine weeks; 20 passed 1M views.
+- The shop has taken **187 paid orders since it opened on November 1**, 109 of them from 106 different buyers in its first four weeks.
 - Every video is 1920x1080 at 60 fps, rendered in **40 to 52 s on one GPU**, and passes an automatic frame check before it goes out.
 - Storefront on Cloudflare Workers, R2 and Stripe Checkout, with a review queue, signed download links and email through Amazon SES.
 
@@ -130,20 +130,20 @@ Deployed AWS's [multi-provider GenAI gateway reference design](https://github.co
 
 ## Open Source
 
-**65 pull requests merged into 48 repositories totalling 750,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
+**65 pull requests merged into 48 repositories totalling 780,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
 
 | Repo | ★ | Merged | What it fixed |
 |---|---|---|---|
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 67.5k | 3 | Kept `node:fs` out of the browser build, fixed 25 tests that failed on every Windows clone, and bounded CCTV media downloads with an idle deadline. |
-| [withastro/astro](https://github.com/withastro/astro/pull/17861) | 64.3k | 1 | Fallback route generation swapped the locale as a substring, corrupting any path segment that merely started with the locale code. |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.7k | 1 | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
-| [psf/black](https://github.com/psf/black/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 42.2k | 2 | Formatting from a notebook crashed because it assumed every stdout has a `.buffer`, and `--unstable` wrapped an unmergeable implicit string concatenation into code it couldn't parse. |
-| [trpc/trpc](https://github.com/trpc/trpc/pull/7555) | 40.9k | 1 | A malformed escape in the request path surfaced as a 500 and a fake internal error, so any crawler hitting `/trpc/%` set off `onError`. It now returns 400. |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 39.3k | 3 | Reference links that resolve on GitHub and for the agent, and "newest first" history that really is, fixing three tests already failing on `main`. |
-| [glanceapp/glance](https://github.com/glanceapp/glance/pull/1080) | 38.4k | 1 | The Docker widget's category filter ran before child containers were grouped, so children without their own label silently disappeared. |
-| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2/pull/30) | 36.3k | 1 | The installer looked for `CLAUDE_HOME`, which Claude Code doesn't have, so anyone who moved their config got the skill installed where it is never read. |
-| [raysan5/raylib](https://github.com/raysan5/raylib/pull/6187) | 35.8k | 1 | `MatrixCompose()` read back vector components it had just overwritten, so most rotations produced a wrong matrix. |
-| [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 35.6k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
+| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 69.9k | 3 | Kept `node:fs` out of the browser build, fixed 25 tests that failed on every Windows clone, and bounded CCTV media downloads with an idle deadline. |
+| [withastro/astro](https://github.com/withastro/astro/pull/17861) | 64.8k | 1 | Fallback route generation swapped the locale as a substring, corrupting any path segment that merely started with the locale code. |
+| [pandas-dev/pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.9k | 1 | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
+| [psf/black](https://github.com/psf/black/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 42.3k | 2 | Formatting from a notebook crashed because it assumed every stdout has a `.buffer`, and `--unstable` wrapped an unmergeable implicit string concatenation into code it couldn't parse. |
+| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 41.6k | 3 | Reference links that resolve on GitHub and for the agent, and "newest first" history that really is, fixing three tests already failing on `main`. |
+| [trpc/trpc](https://github.com/trpc/trpc/pull/7555) | 41.0k | 1 | A malformed escape in the request path surfaced as a 500 and a fake internal error, so any crawler hitting `/trpc/%` set off `onError`. It now returns 400. |
+| [glanceapp/glance](https://github.com/glanceapp/glance/pull/1080) | 38.7k | 1 | The Docker widget's category filter ran before child containers were grouped, so children without their own label silently disappeared. |
+| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2/pull/30) | 36.8k | 1 | The installer looked for `CLAUDE_HOME`, which Claude Code doesn't have, so anyone who moved their config got the skill installed where it is never read. |
+| [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 36.4k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
+| [raysan5/raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | 1 | `MatrixCompose()` read back vector components it had just overwritten, so most rotations produced a wrong matrix. |
 
 Plus 50 more merges across Prefect, fmt, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 27 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
 
@@ -154,10 +154,10 @@ Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/
 ## Experience
 
 **SpinBanner**, Founder & Solo Engineer · 2026 – Present<br>
-Built an automated pipeline that renders 3D logo videos on the GPU and schedules them on TikTok: **540+ posts, 65M views in six weeks**. Launched spinbanner.com on Cloudflare Workers and Stripe: 109 paid orders from 106 buyers in its first four weeks.
+Built an automated pipeline that renders 3D logo videos on the GPU and schedules them on TikTok: **770+ posts, 89M+ views in nine weeks**. Launched spinbanner.com on Cloudflare Workers and Stripe: 187 paid orders in its first seven weeks.
 
-**Freelance Web Developer**, 4 paid clients (2 live, 2 in progress) · 2026<br>
-Moved a caramel shop off Squarespace to a custom Square store ([cherylscaramels.com](https://cherylscaramels.com), 189 subscribers migrated) and replaced a band's paid Wix plans ([rivermistband.com](https://rivermistband.com)). Moved five live sites' email to Amazon SES (DKIM, DMARC) after a shared sending cap blocked client mail.
+**Freelance Web Developer**, 4 paid clients, all live · 2026<br>
+Moved a caramel shop off Squarespace to a custom Square store ([cherylscaramels.com](https://cherylscaramels.com), 189 subscribers migrated) and replaced a band's paid Wix plans ([rivermistband.com](https://rivermistband.com)). Moved eight live sites' email to Amazon SES (DKIM, DMARC) after a shared sending cap blocked client mail.
 
 **Roblox UGC**, Independent Creator · 2025 – Present<br>
 Design and sell avatar items across my Roblox groups: **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year**, 12,000+ of them 3D items and emotes from my own AI pipelines. The 3D generation runs on a local GPU.
