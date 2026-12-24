@@ -6,7 +6,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 **[Portfolio](https://ethanstoner.dev)** &nbsp;·&nbsp; **[Resume (PDF)](https://ethanstoner.dev/Ethan_Stoner_Resume.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/eastoner)** &nbsp;·&nbsp; **[Email](mailto:ethanstoner08@gmail.com)**
 
 - **90+ pull requests merged** into 50+ open-source projects with 800K+ combined stars, including Astro, pandas and Black.
-- **187 paid orders in seven weeks** at SpinBanner, which I founded and engineer alone, plus 4 paid web development clients.
+- **187 paid orders in seven weeks** at SpinBanner, the 3D logo video shop I founded and run alone.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
 - **1.57x faster LLM decoding** at 16k context on an RTX 4090, by finding and removing KV-cache copies.
 
@@ -39,12 +39,12 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 
 ## Experience
 
-<a href="https://spinbanner.com"><img align="right" width="36%" src="assets/projects/spinbanner.webp" alt="SpinBanner 3D logo video: a spinning red tile between two hands"></a>
-
 **[SpinBanner](https://spinbanner.com)**, Founder & Solo Engineer · 2026 – Present
 
+<a href="https://spinbanner.com"><img align="right" width="320" src="assets/projects/spinbanner.webp" alt="SpinBanner 3D logo video: a spinning red tile between two hands"></a>
+
 - A Python pipeline renders logos as looping 3D videos in Blender on the GPU, then captions and schedules them: 780+ automated TikTok posts on an account with 118M+ views.
-- The shop runs on Cloudflare Workers and Stripe. Each order is reviewed, rendered on a home GPU and checked again before delivery.
+- The shop runs on Cloudflare Workers and Stripe. Each order is reviewed, rendered on a home GPU and checked again before delivery.<br clear="right">
 
 **Freelance Web Developer**, 4 paid clients, all live · 2026
 
@@ -54,7 +54,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 
 **Riffyx Labs**, Engineering Mentee · 2025 – 2026
 
-- Deployed AWS's [multi-provider GenAI gateway reference design](https://github.com/aws-solutions-library-samples/guidance-for-multi-provider-generative-ai-gateway-on-aws) with Terraform: ECS Fargate, RDS, ALB, WAF and Bedrock, with Guardrails and PII masking.
+- Deployed AWS's [multi-provider GenAI gateway reference design](https://github.com/aws-solutions-library-samples/guidance-for-multi-provider-generative-ai-gateway-on-aws): ECS Fargate, RDS, ALB, WAF, Bedrock Guardrails and PII masking.
 
 **Roblox UGC**, Independent Creator · 2025 – Present
 
@@ -62,7 +62,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 
 ## Open source
 
-Fixes in codebases I don't maintain, each reviewed and merged by the project's maintainers.
+Five of my merged pull requests. **[See all of them](https://ethanstoner.dev/open-source)**
 
 | Project | Stars | What I fixed |
 |:--|:--|:--|
@@ -72,44 +72,37 @@ Fixes in codebases I don't maintain, each reviewed and merged by the project's m
 | [raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | `MatrixCompose` read back components it had just overwritten, giving wrong rotations. |
 | [Prefect](https://github.com/PrefectHQ/prefect/pull/22980) | 24.4k | Restored a retry backoff that callers had silently lost: jitter ignored the doubling. |
 
-**[See every merged pull request](https://ethanstoner.dev/open-source)**
-
 ## Projects
-
-<a href="https://github.com/ethanstoner/local-llm-lab"><img align="right" width="36%" src="assets/projects/local-llm-lab.webp" alt="Charts of decode speed by prompt length and refusal rate by layer"></a>
 
 **[Local LLM Lab](https://github.com/ethanstoner/local-llm-lab)** · Python, PyTorch, CUDA
 
-**1.57x faster decoding at 16k context** for a 7B model on an RTX 4090. A roofline built from measured hardware ceilings traced the slowdown to KV-cache copies, and a new attention path removed them.
-<br clear="right">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/local-llm-lab-dark.webp"><img align="right" width="320" src="assets/projects/local-llm-lab-light.webp" alt="Decode speed by prompt length: 30.2 tokens per second at 16k tokens, against 19.1 for the default path"></picture>
 
-<a href="https://curbcutproject.org"><img align="right" width="36%" src="assets/projects/curb-cut.webp" alt="Curb Cut Project home page"></a>
+**Finding out why a 7B model slows down on long prompts.** A roofline built from measured hardware ceilings traced it to KV-cache copies, and a new attention path removed them.<br clear="right">
 
 **[Curb Cut Project](https://curbcutproject.org)** · TypeScript, Cloudflare Workers, axe-core
 
-**A WCAG 2.2 accessibility scanner and a published study.** I scanned 70 local nonprofit homepages and 66 had a detectable failure. The [data and methods](https://github.com/ethanstoner/curbcut-research) are open.
-<br clear="right">
+<a href="https://curbcutproject.org"><img align="right" width="320" src="assets/projects/curb-cut.webp" alt="Curb Cut Project home page"></a>
 
-<a href="https://github.com/ethanstoner/kvstore"><img align="right" width="36%" src="assets/projects/kvstore.webp" alt="Terminal session with redis-cli talking to kvstore"></a>
+**A WCAG 2.2 accessibility scanner and a published study.** Of 70 local nonprofit homepages, 66 had a detectable failure. The [data and methods](https://github.com/ethanstoner/curbcut-research) are open.<br clear="right">
 
 **[kvstore](https://github.com/ethanstoner/kvstore)** · Java 21, AI-assisted
 
-**A Redis-compatible database engine: ~100K writes/s and ~130K reads/s** (JMH). It uses its own LSM-tree storage engine, and standard Redis clients connect without changes.
-<br clear="right">
+<a href="https://github.com/ethanstoner/kvstore"><img align="right" width="320" src="assets/projects/kvstore.webp" alt="A key written with redis-cli is still there after kvstore is killed and restarted"></a>
 
-<a href="https://github.com/ethanstoner/tempo-chess"><img align="right" width="36%" src="assets/projects/tempo.webp" alt="Chart of Tempo's score against Stockfish 19 by Elo setting"></a>
+**A Redis-compatible database engine: ~100K writes/s and ~130K reads/s** (JMH). It uses its own LSM-tree storage engine, and standard Redis clients connect without changes.<br clear="right">
 
 **[Tempo](https://github.com/ethanstoner/tempo-chess)** · C++20, PyTorch, AI-assisted
 
-**A chess engine rated 2976 against Stockfish 19's strength-limited levels.** Its neural-network evaluation was trained in PyTorch on 120M self-play positions. [Play it on Lichess](https://lichess.org/@/prospedplayer).
-<br clear="right">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/tempo-dark.webp"><img align="right" width="320" src="assets/projects/tempo-light.webp" alt="Tempo's score against Stockfish 19 rose from 36% to 70% at the 2800 setting"></picture>
 
-<a href="https://github.com/ethanstoner/bytepair"><img align="right" width="36%" src="assets/projects/bytepair.webp" alt="Encoding throughput: bytepair 32.3-45.2 MB/s, tiktoken 20.5, Hugging Face tokenizers 2.1-3.2"></a>
+**A chess engine rated 2976 against Stockfish 19's strength-limited levels.** Its neural-network evaluation was trained in PyTorch on 120M self-play positions. [Play it on Lichess](https://lichess.org/@/prospedplayer).<br clear="right">
 
 **[bytepair](https://github.com/ethanstoner/bytepair)** · Rust, Python, AI-assisted
 
-**GPT-4's tokenizer, 1.6–2.2x faster than tiktoken** with identical output over 7.46M tokens. It trains a vocabulary 3.2–4.9x faster than Hugging Face's tokenizers.
-<br clear="right">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/bytepair-dark.webp"><img align="right" width="320" src="assets/projects/bytepair-light.webp" alt="Encoding speed: bytepair 32 to 45 MB/s, tiktoken 20.5, Hugging Face tokenizers 2 to 3"></picture>
+
+**GPT-4's tokenizer, 1.6–2.2x faster than tiktoken** with identical output over 7.46M tokens. It also trains a vocabulary 3.2–4.9x faster than Hugging Face.<br clear="right">
 
 ## Education
 
