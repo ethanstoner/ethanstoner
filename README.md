@@ -8,7 +8,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 - **90+ pull requests merged** into 50+ open-source projects with 800K+ combined stars, including Astro, pandas and Black.
 - **187 paid orders in seven weeks** at SpinBanner, the 3D logo video shop I founded and run alone.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
-- **1.57x faster LLM decoding** at 16k context on an RTX 4090, by finding and removing KV-cache copies.
+- **1.57x faster LLM decoding** than my first version, at 16k context on an RTX 4090, by finding and removing KV-cache copies.
 
 ## Tech stack
 
@@ -76,7 +76,7 @@ Five of my merged pull requests. **[See all of them](https://ethanstoner.dev/ope
 
 **[Local LLM Lab](https://github.com/ethanstoner/local-llm-lab)** · Python, PyTorch, CUDA
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/local-llm-lab-dark.webp"><img align="right" width="320" src="assets/projects/local-llm-lab-light.webp" alt="Decode speed by prompt length: 30.2 tokens per second at 16k tokens, against 19.1 for the default path"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/local-llm-lab-dark.webp"><img align="right" width="320" src="assets/projects/local-llm-lab-light.webp" alt="Decode speed by prompt length: 30.2 tokens per second at 16k tokens, against 19.1 before the change"></picture>
 
 **Finding out why a 7B model slows down on long prompts.** A roofline built from measured hardware ceilings traced it to KV-cache copies, and a new attention path removed them.<br clear="right">
 
