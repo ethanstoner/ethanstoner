@@ -1,192 +1,117 @@
-<div align="center">
-
 # Ethan Stoner
 
-**Software Engineer · Cloud, Backend & AI Systems**<br>CS at Cal State San Marcos · open to SWE internships and part-time work
+**I build and run software end to end: cloud infrastructure, full-stack web apps and AI pipelines.**<br>
+Computer Science at Cal State San Marcos. Open to software, cloud and AI internships, and part-time work.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ethanstoner.dev)&nbsp;[![Resume](https://img.shields.io/badge/Resume-1b3a72?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xNCAySDZhMiAyIDAgMCAwLTIgMnYxNmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJWOGwtNi02em0tMSA3VjMuNUwxOC41IDlIMTN6TTggMTNoOHYySDh2LTJ6bTAgNGg4djJIOHYtMnoiLz48L3N2Zz4%3D)](https://ethanstoner.dev/Ethan_Stoner_Resume.pdf)&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2MwLTEuMzMtLjAzLTMuMDQtMS44NS0zLjA0LTEuODUgMC0yLjE0IDEuNDUtMi4xNCAyLjk0djUuNjdIOS4zNVY5aDMuNDF2MS41NmguMDVjLjQ4LS45IDEuNjQtMS44NSAzLjM3LTEuODUgMy42IDAgNC4yNyAyLjM3IDQuMjcgNS40NnY2LjI4ek01LjM0IDcuNDNhMi4wNiAyLjA2IDAgMSAxIDAtNC4xMyAyLjA2IDIuMDYgMCAwIDEgMCA0LjEzek03LjEyIDIwLjQ1SDMuNTZWOWgzLjU2djExLjQ1ek0yMi4yMiAwSDEuNzdDLjc5IDAgMCAuNzcgMCAxLjczdjIwLjU0QzAgMjMuMjMuNzkgMjQgMS43NyAyNGgyMC40NWMuOTggMCAxLjc4LS43NyAxLjc4LTEuNzNWMS43M0MyNCAuNzcgMjMuMiAwIDIyLjIyIDB6Ii8%2BPC9zdmc%2B)](https://linkedin.com/in/eastoner)&nbsp;[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ethanstoner08@gmail.com)
+**[Portfolio](https://ethanstoner.dev)** &nbsp;·&nbsp; **[Resume (PDF)](https://ethanstoner.dev/Ethan_Stoner_Resume.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/eastoner)** &nbsp;·&nbsp; **[Email](mailto:ethanstoner08@gmail.com)**
 
-</div>
-
-### Highlights
-
-- **65 pull requests merged into 48 open-source repositories totalling 780,000+ stars**, including Astro, pandas, Black, raylib and Prefect.
-- **4 paid website clients, all live:** moved a caramel shop off Squarespace with all 189 newsletter subscribers, and replaced a band's paid Wix plans with a site its manager edits himself.
-- **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year** across my Roblox groups, 12,000+ of them 3D items and emotes from my own AI pipelines (3D generation runs on a local GPU).
-- **1.57x faster LLM decoding at 16k context** on an RTX 4090, found with a roofline built from measured hardware ceilings.
+- **90+ pull requests merged** into 50+ open-source projects with 800K+ combined stars, including Astro, pandas and Black.
+- **187 paid orders in seven weeks** at SpinBanner, which I founded and engineer alone, plus 4 paid web development clients.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
-- **A Redis-compatible database engine from scratch** in Java 21: ~100K writes/s and ~130K reads/s single-threaded.
-- **Built the [Curb Cut Project](https://curbcutproject.org)**, a WCAG 2.2 scanner on Cloudflare, and published a study of 70 nonprofit homepages: 94.2% had a detectable failure ([open data](https://github.com/ethanstoner/curbcut-research)).
+- **1.57x faster LLM decoding** at 16k context on an RTX 4090, by finding and removing KV-cache copies.
 
-### Tech Stack
+## Tech stack
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cpp,rust,react,nextjs,fastapi,nodejs&perline=10" alt="Python, TypeScript, JavaScript, Java, C++, Rust, React, Next.js, FastAPI, Node.js" height="48"><br>
-  <img src="https://skillicons.dev/icons?i=pytorch,aws,terraform,docker,cloudflare,postgres,sqlite,linux,githubactions,git&perline=10" alt="PyTorch, AWS, Terraform, Docker, Cloudflare, PostgreSQL, SQLite, Linux, GitHub Actions, Git" height="48">
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/python-dark.svg"><img src="assets/tech/python-light.svg" width="72" height="64" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/typescript-dark.svg"><img src="assets/tech/typescript-light.svg" width="72" height="64" alt="TypeScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/javascript-dark.svg"><img src="assets/tech/javascript-light.svg" width="72" height="64" alt="JavaScript"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/aws-dark.svg"><img src="assets/tech/aws-light.svg" width="72" height="64" alt="AWS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/terraform-dark.svg"><img src="assets/tech/terraform-light.svg" width="72" height="64" alt="Terraform"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/cloudflare-dark.svg"><img src="assets/tech/cloudflare-light.svg" width="72" height="64" alt="Cloudflare"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/docker-dark.svg"><img src="assets/tech/docker-light.svg" width="72" height="64" alt="Docker"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/linux-dark.svg"><img src="assets/tech/linux-light.svg" width="72" height="64" alt="Linux"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/github-actions-dark.svg"><img src="assets/tech/github-actions-light.svg" width="72" height="64" alt="GitHub Actions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/postgresql-dark.svg"><img src="assets/tech/postgresql-light.svg" width="72" height="64" alt="PostgreSQL"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/sqlite-dark.svg"><img src="assets/tech/sqlite-light.svg" width="72" height="64" alt="SQLite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/pytorch-dark.svg"><img src="assets/tech/pytorch-light.svg" width="72" height="64" alt="PyTorch"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/hugging-face-dark.svg"><img src="assets/tech/hugging-face-light.svg" width="72" height="64" alt="Hugging Face Transformers"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/onnx-dark.svg"><img src="assets/tech/onnx-light.svg" width="72" height="64" alt="ONNX"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/anthropic-dark.svg"><img src="assets/tech/anthropic-light.svg" width="72" height="64" alt="Anthropic API"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/fastapi-dark.svg"><img src="assets/tech/fastapi-light.svg" width="72" height="64" alt="FastAPI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/nextjs-dark.svg"><img src="assets/tech/nextjs-light.svg" width="72" height="64" alt="Next.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/react-dark.svg"><img src="assets/tech/react-light.svg" width="72" height="64" alt="React"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/nodejs-dark.svg"><img src="assets/tech/nodejs-light.svg" width="72" height="64" alt="Node.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/stripe-dark.svg"><img src="assets/tech/stripe-light.svg" width="72" height="64" alt="Stripe"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/playwright-dark.svg"><img src="assets/tech/playwright-light.svg" width="72" height="64" alt="Playwright"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/pytest-dark.svg"><img src="assets/tech/pytest-light.svg" width="72" height="64" alt="pytest"></picture>
 </p>
-
----
-
-## Selected Projects
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/local-llm-lab-768.webp?v=1" alt="">
-
-### [Local LLM Lab](https://github.com/ethanstoner/local-llm-lab): making a 7B model faster on one GPU, then taking it apart
-
-A measurement framework for Qwen2.5-7B-Instruct on an RTX 4090. It finds where inference time goes, fixes the bottleneck, and tests how refusal works inside the network.
-
-- Built a roofline from measured ceilings (947 GB/s, 157.5 TFLOP/s) with no fitted parameters. It showed the attention path copying the KV cache seven times per layer.
-- Wrote a grouped-query decode path that reads each cached key and value once: **1.57x faster at 16k context, 1.65x at batch 32**, with no measurable fidelity loss against an FP32 reference.
-- Removing one residual-stream direction takes refusal on harmful prompts from **95% to 0-2.5%**. Random directions of the same size do nothing.
-- Paired ABBA benchmarks, and every headline number is a recorded run stored with its hardware, versions and commit. **173 tests.**
-
-`Python` · `PyTorch` · `Transformers` · `CUDA`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/kvstore-768.webp?v=1" alt="">
-
-### [kvstore](https://github.com/ethanstoner/kvstore): a Redis-compatible database engine
-
-An LSM-tree key-value store written from scratch in Java 21. `redis-cli`, `redis-py` and Jedis connect to it unmodified.
-
-- Storage engine shaped like LevelDB/RocksDB: write-ahead log, memtable, sorted SSTables, leveled compaction and bloom filters.
-- **~100K writes/s and ~130K reads/s** single-threaded (JMH, 100K keys). Bloom filters answer missing keys **~90x faster** by skipping the disk.
-- Speaks Redis's RESP protocol over TCP, with TLS, multi-user auth, pub/sub and snapshots.
-- **209 tests**, about 3,800 lines of Java plus 3,300 of tests.
-
-`Java 21` · `LSM-Tree` · `RESP` · `Concurrency`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/tempo-768.webp?v=1" alt="">
-
-### [Tempo](https://github.com/ethanstoner/tempo-chess): a neural-network chess engine <sub>([live on Lichess](https://lichess.org/@/prospedplayer))</sub>
-
-A chess engine written from scratch in C++20, with an NNUE evaluation trained in PyTorch on its own self-play games.
-
-- Rated **2976 (95% CI 2933-3019)** from 300 games against Stockfish 19 capped at 2800-3190, on Stockfish's own scale at 10s + 0.1s. The first version rated 2688.
-- The network trained on **120M self-play positions** beat the hand-written evaluation by **+175 ± 32 Elo**, and every retrain after it had to pass an SPRT match to ship.
-- Lazy SMP search gains **+269 Elo** at 8 threads. Move generation matches all 32 published perft counts (610M nodes, ~144M nodes/s).
-- Plays rated blitz on Lichess as a BOT account, currently around 2600.
-
-`C++20` · `PyTorch` · `NNUE` · `CMake`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/bytepair-768.webp?v=1" alt="">
-
-### [bytepair](https://github.com/ethanstoner/bytepair): GPT-4's tokenizer, rebuilt in Rust
-
-A byte-level BPE tokenizer with a Rust engine behind PyO3 bindings, and a pure-Python reference kept alongside it as the oracle.
-
-- **1.6-2.2x faster than tiktoken** on one thread, with **zero mismatches** over 7.46M tokens on cl100k and o200k, plus a 1M-string fuzz.
-- Trains a vocabulary **3.2-4.9x faster than Hugging Face tokenizers**, with merges identical to the Python reference.
-- Hand-written pre-tokenizer splitters replace the regex engine and run **15.5-20x faster** than it.
-- Refuses a literal `<|endoftext|>` in user text, which Hugging Face's GPT-4 port turns into the special token. **151 tests** (138 Python, 13 Rust), CI green.
-
-`Rust` · `Python` · `PyO3` · `maturin`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/heart-disease-audit-768.webp?v=1" alt="">
-
-### [Heart Disease Audit](https://github.com/ethanstoner/heart-disease-audit): a reproducibility audit of a popular ML dataset
-
-Traces the Kaggle Heart Failure Prediction CSV back to its four UCI hospital sources and measures what that changes.
-
-- Found that the filled-in missing values encode the diagnosis: every filled `ST_Slope` is `Flat` for heart disease (111 of 111) and `Up` without it (191 of 191).
-- Undoing the fill drops the typical pipeline's median accuracy from **86.4% to 79.3%** over 1,000 paired splits.
-- A pre-registered survey of 30 public notebooks found **0 of 30** mention it. Every prediction was committed before its experiment ran, and 14 of 15 held up.
-- Leave-one-hospital-out AUC is about **0.83**. **77 tests**, and all five notebooks run in CI.
-
-`Python` · `pandas` · `scikit-learn` · `pytest`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/websites/spinbanner-home-768.webp" alt="">
-
-### [SpinBanner](https://spinbanner.com): logos in, looping 3D videos out
-
-An automated pipeline that renders 3D logo videos in Blender, schedules them on TikTok and sells custom ones. I'm the sole engineer; the source is private.
-
-- **770+ automated posts reached 89M+ TikTok views** in nine weeks; 20 passed 1M views.
-- The shop has taken **187 paid orders since it opened on November 1**, 109 of them from 106 different buyers in its first four weeks.
-- Every video is 1920x1080 at 60 fps, rendered in **40 to 52 s on one GPU**, and passes an automatic frame check before it goes out.
-- Storefront on Cloudflare Workers, R2 and Stripe Checkout, with a review queue, signed download links and email through Amazon SES.
-
-`Python` · `Blender` · `FFmpeg` · `Cloudflare Workers` · `Stripe`
-<br clear="right">
-
-<img align="right" width="300" src="https://ethanstoner.dev/media/genai-gateway-696.webp?v=1" alt="">
-
-### GenAI Gateway on AWS: cloud deployment
-
-Deployed AWS's [multi-provider GenAI gateway reference design](https://github.com/aws-solutions-library-samples/guidance-for-multi-provider-generative-ai-gateway-on-aws) from an empty repository to a working, TLS-secured endpoint, as a task set by Cisco professionals at Riffyx Labs. The architecture is AWS's; the deployment was mine. It was stood up end to end and then torn down.
-
-- **~120 AWS resources in Terraform**: VPC, ECS Fargate, ALB, RDS, ElastiCache, WAF, Secrets Manager, Route 53 + ACM, remote S3 state.
-- LiteLLM in front of Amazon Bedrock behind one OpenAI-compatible endpoint, with least-privilege IAM and per-key cost tracking.
-- Traced a PII-masking defect in the Presidio sidecar to a dependency version, and fixed it with a controlled upgrade and regression tests.
-
-`AWS` · `Terraform` · `ECS Fargate` · `Bedrock` · `LiteLLM`
-<br clear="right">
-
----
-
-## Open Source
-
-**65 pull requests merged into 48 repositories totalling 780,000+ stars.** These are fixes in codebases I don't maintain, found by reading unfamiliar code, diagnosed by measurement and defended in review. The ten largest repositories:
-
-| Repo | ★ | Merged | What it fixed |
-|---|---|---|---|
-| [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 69.9k | 3 | Kept `node:fs` out of the browser build, fixed 25 tests that failed on every Windows clone, and bounded CCTV media downloads with an idle deadline. |
-| [withastro/astro](https://github.com/withastro/astro/pull/17861) | 64.8k | 1 | Fallback route generation swapped the locale as a substring, corrupting any path segment that merely started with the locale code. |
-| [pandas-dev/pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.9k | 1 | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
-| [psf/black](https://github.com/psf/black/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 42.3k | 2 | Formatting from a notebook crashed because it assumed every stdout has a `.buffer`, and `--unstable` wrapped an unmergeable implicit string concatenation into code it couldn't parse. |
-| [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading/pulls?q=is%3Apr+author%3Aethanstoner+is%3Amerged) | 41.6k | 3 | Reference links that resolve on GitHub and for the agent, and "newest first" history that really is, fixing three tests already failing on `main`. |
-| [trpc/trpc](https://github.com/trpc/trpc/pull/7555) | 41.0k | 1 | A malformed escape in the request path surfaced as a 500 and a fake internal error, so any crawler hitting `/trpc/%` set off `onError`. It now returns 400. |
-| [glanceapp/glance](https://github.com/glanceapp/glance/pull/1080) | 38.7k | 1 | The Docker widget's category filter ran before child containers were grouped, so children without their own label silently disappeared. |
-| [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2/pull/30) | 36.8k | 1 | The installer looked for `CLAUDE_HOME`, which Claude Code doesn't have, so anyone who moved their config got the skill installed where it is never read. |
-| [qarmin/czkawka](https://github.com/qarmin/czkawka/pull/2077) | 36.4k | 1 | Similar Images skipped every `.dng` raw photo without a word, and `-x dng` was rejected outright. |
-| [raysan5/raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | 1 | `MatrixCompose()` read back vector components it had just overwritten, so most rotations produced a wrong matrix. |
-
-Plus 50 more merges across Prefect, fmt, Kivy, FreshRSS, PyInstaller, Simon Willison's llm, kornia, OpenLayers, Luau, Terser, Puma and 27 other repositories: [full list on ethanstoner.dev](https://ethanstoner.dev/open-source).
-
-Two worth reading in full: [rakazo #322](https://github.com/elie222/rakazo/pull/322), where the reporter wrote "I cannot explain the root cause" and I narrowed it down by elimination, and [trueforge #464](https://github.com/truefoundry/trueforge/pull/464), where a reviewer asked whether an abort was needed and I measured it instead of arguing: `Promise.race` frees the caller but leaves the socket open.
-
----
 
 ## Experience
 
-**SpinBanner**, Founder & Solo Engineer · 2026 – Present<br>
-Built an automated pipeline that renders 3D logo videos on the GPU and schedules them on TikTok: **770+ posts, 89M+ views in nine weeks**. Launched spinbanner.com on Cloudflare Workers and Stripe: 187 paid orders in its first seven weeks.
+<a href="https://spinbanner.com"><img align="right" width="36%" src="assets/projects/spinbanner.webp" alt="SpinBanner 3D logo video: a spinning red tile between two hands"></a>
 
-**Freelance Web Developer**, 4 paid clients, all live · 2026<br>
-Moved a caramel shop off Squarespace to a custom Square store ([cherylscaramels.com](https://cherylscaramels.com), 189 subscribers migrated) and replaced a band's paid Wix plans ([rivermistband.com](https://rivermistband.com)). Moved eight live sites' email to Amazon SES (DKIM, DMARC) after a shared sending cap blocked client mail.
+**[SpinBanner](https://spinbanner.com)**, Founder & Solo Engineer · 2026 – Present
 
-**Roblox UGC**, Independent Creator · 2025 – Present<br>
-Design and sell avatar items across my Roblox groups: **15,800+ sales and 356k Robux (~$1.3k at the DevEx rate) in the past year**, 12,000+ of them 3D items and emotes from my own AI pipelines. The 3D generation runs on a local GPU.
+- A Python pipeline renders logos as looping 3D videos in Blender on the GPU, then captions and schedules them: 780+ automated TikTok posts on an account with 118M+ views.
+- The shop runs on Cloudflare Workers and Stripe. Each order is reviewed, rendered on a home GPU and checked again before delivery.
 
-**Riffyx Labs**, Engineering Mentee · 2025 – 2026<br>
-Deployed a multi-provider GenAI gateway on AWS end to end, provisioning ~120 resources with Terraform across ECS Fargate, RDS, ALB, WAF and Bedrock, with Guardrails and PII masking.
+**Freelance Web Developer**, 4 paid clients, all live · 2026
 
----
+- Moved a caramel shop off Squarespace to a custom Square store and migrated its 189 subscribers: [cherylscaramels.com](https://cherylscaramels.com).
+- Replaced a band's paid Wix plans with a site its manager edits, a PayPal shop and a newsletter: [rivermistband.com](https://rivermistband.com).
+- Moved eight live sites' email to Amazon SES (DKIM, DMARC) after a shared sending cap blocked client mail.
 
-## More Work
+**Riffyx Labs**, Engineering Mentee · 2025 – 2026
 
-| Project | What it does | Stack |
-|---|---|---|
-| [aibackflip](https://github.com/ethanstoner/aibackflip) | A humanoid learns to backflip on a 2D physics engine and PPO both written from scratch: 24 of 24 flips land, and 83% still land when shoved mid-flight. 313 tests. | `C++` `Python` `PyTorch` |
-| [strata](https://github.com/ethanstoner/strata) | One Rust binary turns a folder of CT or MRI files into a browser viewer with hand-written WebGL2 volume rendering, ordering slices by scanner geometry rather than file index. 129 tests. | `Rust` `WebGL2` `TypeScript` |
-| [Universe Simulator](https://github.com/ethanstoner/universe-simulator-cpp) | Newtonian N-body gravity from real astronomical data, with four integrators, Barnes-Hut or exact summation, and live energy diagnostics. 160 unit tests; CI runs the OpenGL self-test headlessly (41,005 checks). | `C++20` `OpenGL` `CMake` |
-| [NeuroRacer](https://github.com/ethanstoner/neuro-racer) | Neuroevolution racing cars as a generalisation lab, with every claim pre-registered in git. The champion laps 43/43 clockwise test tracks and 0/42 counter-clockwise; training both ways makes 5/5 seeds lap all 100 in both directions. Includes a TypeScript track editor parity-tested against the trainer's NumPy checks, [live in the browser](https://neuroracer.ethanstoner.dev). | `Python` `NumPy` `TypeScript` |
-| [RAG From Scratch](https://github.com/ethanstoner/rag-from-scratch) | 18 RAG techniques in plain Python, scored on 300 MultiHop-RAG queries with paired bootstrap CIs. A reranker lifts exact match from 0.563 to 0.667; CRAG and Self-RAG both hurt. | `Python` `Ollama` `pytest` |
-| Pincer <sub>(private)</sub> | Closed-loop agent driving physical Android phones over ADB with a fine-tuned YOLO11 detector that labels its own training data. | `Python` `PyTorch` `YOLO11` |
-| [Qorlyt](https://github.com/ethanstoner/3d-generator) | One image becomes a textured 3D model in about 90 seconds (median of 64 runs) on a local ComfyUI + Hunyuan3D 2.1 pipeline, behind FastAPI with live progress. | `Python` `FastAPI` `ComfyUI` |
-| [CSUSM Campus Monitor](https://github.com/ethanstoner/csusm-monitor) | Counts people on live campus camera streams with an open-vocabulary grounding model, falling back to YOLOv8n without a GPU. 133 tests. | `Python` `FastAPI` `OpenCV` |
-| [Lyric Generator](https://github.com/ethanstoner/lyric-generator) | Spotify link in, lyric video out, with Whisper word-level timing. | `Python` `FastAPI` `Whisper` |
-| [Hunyuan3D-2.1 Install Guide](https://github.com/ethanstoner/Hunyuan3D-2.1-Complete-Install-Guide) | Step-by-step Windows install for Hunyuan3D-2.1 + ComfyUI. My most-starred repo. | `Docs` |
+- Deployed AWS's [multi-provider GenAI gateway reference design](https://github.com/aws-solutions-library-samples/guidance-for-multi-provider-generative-ai-gateway-on-aws) with Terraform: ECS Fargate, RDS, ALB, WAF and Bedrock, with Guardrails and PII masking.
 
----
+**Roblox UGC**, Independent Creator · 2025 – Present
 
-## Education & Certifications
+- 15,800+ sales in the past year, 12,000+ of them 3D items and emotes from my own AI pipelines.
 
-- **Cal State San Marcos**, B.S. Computer Science · Fall 2026 – 2030 (expected)
-- **Great Oak High School**, Temecula, CA, Diploma · June 2026
-- **Anthropic (Claude Academy, 24 badges):** Claude API, Amazon Bedrock, Google Cloud, Model Context Protocol (Advanced), Agent Skills, Claude Code ([all, each with a verify link](https://ethanstoner.dev/certifications))
-- **OpenAI Academy:** Agents & Workflows, AI Foundations, Applied AI Foundations
+## Open source
+
+Fixes in codebases I don't maintain, each reviewed and merged by the project's maintainers.
+
+| Project | Stars | What I fixed |
+|:--|:--|:--|
+| [Astro](https://github.com/withastro/astro/pull/17861) | 64.8k | Fallback routes corrupted any path segment that started with the locale code. |
+| [pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.9k | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
+| [Black](https://github.com/psf/black/pull/5411) | 42.3k | Formatting from a notebook crashed: it assumed every stdout has a `.buffer`. |
+| [raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | `MatrixCompose` read back components it had just overwritten, giving wrong rotations. |
+| [Prefect](https://github.com/PrefectHQ/prefect/pull/22980) | 24.4k | Restored a retry backoff that callers had silently lost: jitter ignored the doubling. |
+
+**[See every merged pull request](https://ethanstoner.dev/open-source)**
+
+## Projects
+
+<a href="https://github.com/ethanstoner/local-llm-lab"><img align="right" width="36%" src="assets/projects/local-llm-lab.webp" alt="Charts of decode speed by prompt length and refusal rate by layer"></a>
+
+**[Local LLM Lab](https://github.com/ethanstoner/local-llm-lab)** · Python, PyTorch, CUDA
+
+**1.57x faster decoding at 16k context** for a 7B model on an RTX 4090. A roofline built from measured hardware ceilings traced the slowdown to KV-cache copies, and a new attention path removed them.
+<br clear="right">
+
+<a href="https://curbcutproject.org"><img align="right" width="36%" src="assets/projects/curb-cut.webp" alt="Curb Cut Project home page"></a>
+
+**[Curb Cut Project](https://curbcutproject.org)** · TypeScript, Cloudflare Workers, axe-core
+
+**A WCAG 2.2 accessibility scanner and a published study.** I scanned 70 local nonprofit homepages and 66 had a detectable failure. The [data and methods](https://github.com/ethanstoner/curbcut-research) are open.
+<br clear="right">
+
+<a href="https://github.com/ethanstoner/kvstore"><img align="right" width="36%" src="assets/projects/kvstore.webp" alt="Terminal session with redis-cli talking to kvstore"></a>
+
+**[kvstore](https://github.com/ethanstoner/kvstore)** · Java 21, AI-assisted
+
+**A Redis-compatible database engine: ~100K writes/s and ~130K reads/s** (JMH). It uses its own LSM-tree storage engine, and standard Redis clients connect without changes.
+<br clear="right">
+
+<a href="https://github.com/ethanstoner/tempo-chess"><img align="right" width="36%" src="assets/projects/tempo.webp" alt="Chart of Tempo's score against Stockfish 19 by Elo setting"></a>
+
+**[Tempo](https://github.com/ethanstoner/tempo-chess)** · C++20, PyTorch, AI-assisted
+
+**A chess engine rated 2976 against Stockfish 19's strength-limited levels.** Its neural-network evaluation was trained in PyTorch on 120M self-play positions. [Play it on Lichess](https://lichess.org/@/prospedplayer).
+<br clear="right">
+
+<a href="https://github.com/ethanstoner/bytepair"><img align="right" width="36%" src="assets/projects/bytepair.webp" alt="Encoding throughput: bytepair 32.3-45.2 MB/s, tiktoken 20.5, Hugging Face tokenizers 2.1-3.2"></a>
+
+**[bytepair](https://github.com/ethanstoner/bytepair)** · Rust, Python, AI-assisted
+
+**GPT-4's tokenizer, 1.6–2.2x faster than tiktoken** with identical output over 7.46M tokens. It trains a vocabulary 3.2–4.9x faster than Hugging Face's tokenizers.
+<br clear="right">
+
+## Education
+
+**Cal State San Marcos**, B.S. Computer Science · Fall 2026 – 2030 (expected)<br>
+**Anthropic**, 24 Claude Academy badges, including Claude API, Bedrock, MCP and Claude Code · 2026 ([verify](https://ethanstoner.dev/certifications))
