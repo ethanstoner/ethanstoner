@@ -90,7 +90,7 @@ Five of my merged pull requests. **[See all of them](https://ethanstoner.dev/ope
 
 <a href="https://github.com/ethanstoner/kvstore"><img align="right" width="320" src="assets/projects/kvstore.webp" alt="A key written with redis-cli is still there after kvstore is killed and restarted"></a>
 
-**A Redis-compatible database engine: ~100K writes/s and ~130K reads/s** (JMH). It uses its own LSM-tree storage engine, and standard Redis clients connect without changes.<br clear="right">
+**A Redis-compatible database engine: ~105K writes/s and ~120K reads/s** (JMH). It uses its own LSM-tree storage engine, and standard Redis clients connect without changes.<br clear="right">
 
 **[Tempo](https://github.com/ethanstoner/tempo-chess)** · C++20, PyTorch, AI-assisted
 
