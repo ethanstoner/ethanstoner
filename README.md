@@ -5,7 +5,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 
 **[Portfolio](https://ethanstoner.dev)** &nbsp;·&nbsp; **[Resume (PDF)](https://ethanstoner.dev/Ethan_Stoner_Resume.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/eastoner)** &nbsp;·&nbsp; **[Email](mailto:ethanstoner08@gmail.com)**
 
-- **90+ pull requests merged** into 50+ open-source projects with 800K+ combined stars, including Astro, pandas and Black.
+- **107 pull requests merged** into 58 open-source projects with 862,000+ combined stars, including Astro, pandas and Black.
 - **187 paid orders in seven weeks** at SpinBanner, the 3D logo video shop I founded and run alone.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
 - **1.57x faster LLM decoding** than my first version, at 16k context on an RTX 4090, by finding and removing KV-cache copies.
@@ -66,9 +66,9 @@ Five of my merged pull requests. **[See all of them](https://ethanstoner.dev/ope
 
 | Project | Stars | What I fixed |
 |:--|:--|:--|
-| [Astro](https://github.com/withastro/astro/pull/17861) | 64.8k | Fallback routes corrupted any path segment that started with the locale code. |
+| [Astro](https://github.com/withastro/astro/pull/17861) | 64.9k | Fallback routes corrupted any path segment that started with the locale code. |
 | [pandas](https://github.com/pandas-dev/pandas/pull/67406) | 50.9k | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
-| [Black](https://github.com/psf/black/pull/5411) | 42.3k | Formatting from a notebook crashed: it assumed every stdout has a `.buffer`. |
+| [Black](https://github.com/psf/black/pull/5411) | 42.4k | Formatting from a notebook crashed: it assumed every stdout has a `.buffer`. |
 | [raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | `MatrixCompose` read back components it had just overwritten, giving wrong rotations. |
 | [Prefect](https://github.com/PrefectHQ/prefect/pull/22980) | 24.4k | Restored a retry backoff that callers had silently lost: jitter ignored the doubling. |
 
