@@ -5,7 +5,7 @@ Computer Science at Cal State San Marcos. Open to software, cloud and AI interns
 
 **[Portfolio](https://ethanstoner.dev)** &nbsp;·&nbsp; **[Resume (PDF)](https://ethanstoner.dev/Ethan_Stoner_Resume.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/eastoner)** &nbsp;·&nbsp; **[Email](mailto:ethanstoner08@gmail.com)**
 
-- **111 pull requests merged** into 60 open-source projects with 873,000+ combined stars, including Astro, pandas and Black.
+- **117 pull requests merged** into 64 open-source projects with 919,000+ combined stars, including Astro, pandas and Black.
 - **187 paid orders in seven weeks** at SpinBanner, the 3D logo video shop I founded and run alone.
 - **~120 AWS resources provisioned with Terraform** to deploy a multi-provider GenAI gateway end to end.
 - **1.57x faster LLM decoding** than my first version, at 16k context on an RTX 4090, by finding and removing KV-cache copies.
