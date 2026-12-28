@@ -69,7 +69,7 @@ Five of my merged pull requests. **[See all of them](https://ethanstoner.dev/ope
 | [Astro](https://github.com/withastro/astro/pull/17861) | 65.0k | Fallback routes corrupted any path segment that started with the locale code. |
 | [pandas](https://github.com/pandas-dev/pandas/pull/67406) | 51.0k | `qcut` never validated `q`: a bad bin count raised the wrong error, or none at all. |
 | [Black](https://github.com/psf/black/pull/5411) | 42.4k | Formatting from a notebook crashed: it assumed every stdout has a `.buffer`. |
-| [raylib](https://github.com/raysan5/raylib/pull/6187) | 36.1k | `MatrixCompose` read back components it had just overwritten, giving wrong rotations. |
+| [raylib](https://github.com/raysan5/raylib/pull/6187) | 36.2k | `MatrixCompose` read back components it had just overwritten, giving wrong rotations. |
 | [Prefect](https://github.com/PrefectHQ/prefect/pull/22980) | 24.4k | Restored a retry backoff that callers had silently lost: jitter ignored the doubling. |
 
 ## Projects
